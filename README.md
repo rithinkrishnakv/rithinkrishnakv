@@ -79,7 +79,9 @@
 
 <div align="center">
 
-<img src="./rithin-projects.svg" alt="Deployed security tools" width="640"/>
+<img src="./rithin-projects.svg" alt="Deployed security tools — APEX and PwnPal flagship" width="640"/>
+
+<sub>Flagships: <a href="https://github.com/rithinkrishnakv/APEX">APEX v10.2</a> — authorization testing engine · <a href="https://github.com/rithinkrishnakv/PwnPal">PwnPal v7.0</a> — universal CTF assistant</sub>
 
 <br/>
 
@@ -97,7 +99,9 @@
 
 <br/>
 
-<sub>Advisories: <a href="https://github.com/advisories/GHSA-j3x4-864r-x7q6">gguf-parser-go</a> · <a href="https://github.com/advisories/GHSA-8pp7-j5x6-h8qc">gltf</a> · <a href="https://github.com/advisories/GHSA-hr2w-xm36-76gp">netpbm</a></sub>
+<sub>Advisories: <a href="https://github.com/advisories/GHSA-j3x4-864r-x7q6">gguf-parser-go</a> · <a href="https://github.com/advisories/GHSA-8pp7-j5x6-h8qc">gltf</a> &nbsp;|&nbsp; CERT-In Hall of Fame (June 2026) · Cataclysm CTF 2026 — 14th, team top scorer · CEH v13 · ADCD v3</sub>
+
+<sub>4 documented findings · 2 merged patches · 1 published advisory · 100+ pentest labs</sub>
 
 </div>
 
