@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated banner (local SVG — no external render service, so it never breaks/rate-limits) -->
-<img src="./rithin-banner.svg" alt="Rithin Krishna (Rimu) — Security Researcher" width="100%"/>
+<img src="./rithin-banner-v3.svg" alt="Rithin Krishna (Rimu) — Security Researcher" width="100%"/>
 
 <br/>
 

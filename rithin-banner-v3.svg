@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Rithin Krishna (Rimu) — Security Researcher and Bug Bounty Hunter. Builder of APEX and PwnPal.">
+<title>Rithin Krishna (Rimu) — Security Researcher · Bug Bounty Hunter</title>
+<defs>
+  <style><![CDATA[
+    .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    @keyframes flow{to{stroke-dashoffset:-96}}
+    @keyframes scan{0%{transform:translateY(-70px);opacity:0}18%{opacity:1}82%{opacity:1}100%{transform:translateY(370px);opacity:0}}
+    @keyframes twinkle{0%,100%{opacity:.18}50%{opacity:.75}}
+    .rise{animation:rise .8s ease-out both}
+    .d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.42s}.d5{animation-delay:.54s}
+    .cursor{animation:blink 1.05s step-start infinite}
+    .dot{animation:pulse 2s ease-in-out infinite}
+    .flow{stroke-dasharray:5 9;animation:flow 3.4s linear infinite}
+    .scan{animation:scan 7s ease-in-out infinite}
+    .star{animation:twinkle 3.6s ease-in-out infinite}
+  ]]></style>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#04070f"/>
+    <stop offset="52%" stop-color="#0a1626"/>
+    <stop offset="100%" stop-color="#0b1020"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00d9ff"/>
+    <stop offset="55%" stop-color="#38bdf8"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#7ee7ff"/>
+    <stop offset="55%" stop-color="#00c8f5"/>
+    <stop offset="100%" stop-color="#b7a6ff"/>
+  </linearGradient>
+  <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#00d9ff" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#00d9ff" stop-opacity=".07"/>
+    <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glowC" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#00d9ff" stop-opacity=".20"/>
+    <stop offset="100%" stop-color="#00d9ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowP" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#a78bfa" stop-opacity=".18"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.1" fill="#7dd3fc" opacity=".13"/>
+  </pattern>
+  <clipPath id="frame"><rect x="6" y="6" width="1188" height="328" rx="22"/></clipPath>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect x="6" y="6" width="1188" height="328" fill="url(#bg)"/>
+  <rect x="6" y="6" width="1188" height="328" fill="url(#dots)"/>
+  <ellipse cx="180" cy="40" rx="360" ry="190" fill="url(#glowC)"/>
+  <ellipse cx="1060" cy="300" rx="380" ry="210" fill="url(#glowP)"/>
+  <rect class="scan" x="6" y="0" width="1188" height="64" fill="url(#scanG)"/>
+
+  <!-- faint constellation, kept behind the terminal card -->
+  <g stroke="#38bdf8" stroke-width="1.2" opacity=".38">
+    <path d="M820 66 L918 40 L1032 84 L1152 88" fill="none" class="flow"/>
+    <path d="M918 40 L972 132 L1152 88" fill="none" opacity=".55"/>
+  </g>
+  <g fill="#bae6fd">
+    <circle class="star" cx="820" cy="66" r="3"/>
+    <circle class="star" cx="918" cy="40" r="3.6" style="animation-delay:.7s"/>
+    <circle class="star" cx="1032" cy="84" r="3" style="animation-delay:1.3s"/>
+    <circle class="star" cx="1152" cy="88" r="3.4" style="animation-delay:1.9s"/>
+    <circle class="star" cx="972" cy="132" r="2.6" fill="#c4b5fd" style="animation-delay:2.4s"/>
+  </g>
+
+  <!-- LEFT: identity -->
+  <g class="rise">
+    <circle cx="56" cy="52" r="6" fill="#f87171" opacity=".9"/>
+    <circle cx="78" cy="52" r="6" fill="#fbbf24" opacity=".9"/>
+    <circle cx="100" cy="52" r="6" fill="#34d399" opacity=".9"/>
+    <text class="mono" x="126" y="58" font-size="15" fill="#7c93ad">~/whoami.sh</text>
+    <g class="mono" font-size="15">
+      <circle class="dot" cx="1046" cy="52" r="5" fill="#34d399"/>
+      <text x="1060" y="58" fill="#6ee7b7" letter-spacing="2">ONLINE</text>
+    </g>
+  </g>
+
+  <text class="mono rise d1" x="54" y="102" font-size="17" fill="#5eead4">rimu@kali<tspan fill="#7c93ad">:~$</tspan><tspan fill="#e2e8f0"> whoami</tspan></text>
+
+  <text class="sans rise d2" x="50" y="162" font-size="63" font-weight="800" letter-spacing="1.5" fill="url(#name)" filter="url(#soft)">RITHIN KRISHNA</text>
+
+  <g class="rise d3">
+    <text class="mono" x="54" y="198" font-size="21" font-weight="700" fill="#f1f5f9">Security Researcher <tspan fill="#00d9ff">·</tspan> Bug Bounty Hunter</text>
+    <text class="sans" x="54" y="228" font-size="17" fill="#94a9c0">aka <tspan fill="#c4b5fd" font-weight="700">Rimu</tspan> — turning vulnerabilities into defenses.</text>
+  </g>
+
+  <!-- flagship pills -->
+  <g class="mono rise d4" font-size="15" font-weight="700">
+    <rect x="54" y="248" width="172" height="36" rx="18" fill="#00d9ff" fill-opacity=".10" stroke="#00d9ff" stroke-opacity=".55"/>
+    <path d="M76 258 l7 7 -7 7 -7 -7 z" fill="#00d9ff"/><text x="92" y="272" fill="#7ee7ff">APEX</text>
+    <text x="162" y="272" fill="#94a9c0" font-weight="400">v10.2</text>
+
+    <rect x="240" y="248" width="196" height="36" rx="18" fill="#a78bfa" fill-opacity=".10" stroke="#a78bfa" stroke-opacity=".55"/>
+    <circle cx="264" cy="262" r="5" fill="#c4b5fd"/><path d="M257 274 h14 l-3 -7 h-8 z" fill="#c4b5fd"/><text x="280" y="272" fill="#c4b5fd">PwnPal</text>
+    <text x="376" y="272" fill="#94a9c0" font-weight="400">v7.0</text>
+
+    <rect x="450" y="248" width="134" height="36" rx="18" fill="#34d399" fill-opacity=".08" stroke="#34d399" stroke-opacity=".45"/>
+    <text x="474" y="272" fill="#6ee7b7">CEH v13</text>
+  </g>
+
+  <text class="mono rise d5" x="54" y="314" font-size="15" fill="#7c93ad">Kerala, IN<tspan fill="#334155">   ·   </tspan><tspan fill="#a5c4de">rithinkrishnakv.vercel.app</tspan><tspan fill="#334155">   ·   </tspan><tspan fill="#a5c4de">x.com/R1thin</tspan></text>
+
+  <!-- RIGHT: flagship terminal -->
+  <g class="rise d3">
+    <rect x="716" y="96" width="428" height="196" rx="16" fill="#060d18" fill-opacity=".86" stroke="#1e3a52" stroke-width="1.4"/>
+    <path d="M716 112 a16 16 0 0 1 16 -16 h396 a16 16 0 0 1 16 16 v18 h-428 z" fill="#0b1a2c"/>
+    <circle cx="742" cy="113" r="5" fill="#f87171" opacity=".85"/>
+    <circle cx="762" cy="113" r="5" fill="#fbbf24" opacity=".85"/>
+    <circle cx="782" cy="113" r="5" fill="#34d399" opacity=".85"/>
+    <text class="mono" x="800" y="119" font-size="14" fill="#7c93ad">flagships — live</text>
+
+    <g class="mono" font-size="16.5">
+      <text x="744" y="162" fill="#5eead4">$<tspan fill="#e2e8f0"> apex scan --authz</tspan></text>
+      <path d="M744 184 l5 5 l9 -10" stroke="#6ee7b7" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="768" y="190" fill="#a5c4de">authorization bugs, evidence-first</text>
+      <text x="744" y="228" fill="#c4b5fd">$<tspan fill="#e2e8f0"> pwnpal solve ./challenge</tspan></text>
+      <path d="M744 250 l5 5 l9 -10" stroke="#6ee7b7" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="768" y="256" fill="#a5c4de">flags labelled — never guessed</text>
+    </g>
+    <rect class="cursor" x="744" y="268" width="10" height="16" fill="#00d9ff"/>
+  </g>
+</g>
+
+<rect x="6" y="6" width="1188" height="328" rx="22" fill="none" stroke="url(#edge)" stroke-width="2" opacity=".75"/>
+<!-- corner brackets -->
+<g stroke="#00d9ff" stroke-width="2.4" fill="none" opacity=".9" stroke-linecap="round">
+  <path d="M28 44 V30 a8 8 0 0 1 8 -8 h14"/>
+  <path d="M1150 22 h14 a8 8 0 0 1 8 8 v14"/>
+  <path d="M1172 296 v14 a8 8 0 0 1 -8 8 h-14"/>
+  <path d="M50 318 H36 a8 8 0 0 1 -8 -8 v-14"/>
+</g>
+</svg>
