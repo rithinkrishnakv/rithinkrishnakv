@@ -94,8 +94,7 @@
   <text class="sans rise d2" x="50" y="162" font-size="63" font-weight="800" letter-spacing="1.5" fill="url(#name)" filter="url(#soft)">RITHIN KRISHNA</text>
 
   <g class="rise d3">
-    <text class="mono" x="54" y="198" font-size="21" font-weight="700" fill="#f1f5f9">Security Researcher <tspan fill="#00d9ff">·</tspan> Bug Bounty Hunter</text>
-    <rect class="cursor" x="480" y="180" width="11" height="21" fill="#00d9ff"/>
+    <text class="mono" x="54" y="198" font-size="21" font-weight="700" fill="#f1f5f9">Security Researcher <tspan fill="#00d9ff">·</tspan> Bug Bounty Hunter<tspan class="cursor" fill="#00d9ff"> _</tspan></text>
     <text class="sans" x="54" y="228" font-size="17" fill="#94a9c0">aka <tspan fill="#c4b5fd" font-weight="700">Rimu</tspan> — turning vulnerabilities into defenses.</text>
   </g>
 
